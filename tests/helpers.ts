@@ -5,9 +5,7 @@
 
 /** A queued item: a full `Response`, a descriptor, or a plain JSON value (200). */
 export type QueuedResponse =
-  | Response
-  | { status: number; body?: string; contentType?: string }
-  | unknown;
+  Response | { status: number; body?: string; contentType?: string } | unknown;
 
 /** Builds a `Response` from a queue item. */
 function toResponse(item: QueuedResponse): Response {
