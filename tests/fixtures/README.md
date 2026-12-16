@@ -7,7 +7,7 @@ data**, maintained by the University of New Mexico. They are provided under
 - Source: [DrugCentral](https://drugcentral.org) and its
   [about page](https://drugcentral.org/about).
 - Data license: [Creative Commons Attribution-ShareAlike 4.0
-  International](https://creativecommons.org/licenses/by-sa/4.0/).
+International](https://creativecommons.org/licenses/by-sa/4.0/).
 - Citation: [DrugCentral: a drug–target interaction resource](https://pubmed.ncbi.nlm.nih.gov/27683582/),
   _Nucleic Acids Research_.
 - Provenance: each response's `.meta.json` records its request URL, retrieval
